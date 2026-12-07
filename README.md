@@ -73,7 +73,3 @@ wunderground.com no sirve la tabla de datos renderizada en el HTML de sus págin
 ## Licencia
 
 Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
-
-## Autor
-
-**Jaime Alekos** — [jaimealekos.com](http://www.jaimealekos.com) — contacto [arroba] jaimealekos [punto] com
