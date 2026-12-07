@@ -27,6 +27,8 @@ Uso:
 
 Ejemplo:
     alertalluvia.py ICHIVA39
+
+Autor: Jaime Alekos - http://www.jaimealekos.com - contacto [arroba] jaimealekos [punto] com
 """
 
 import argparse
